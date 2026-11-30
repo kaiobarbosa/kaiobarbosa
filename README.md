@@ -1,19 +1,13 @@
-<h1 data-importer="text" align="left"></h1>
-
 ###
 
 <p data-importer="text" align="left">Sou um Desenvolvedor de Software Júnior com dois anos de experiência, atuando na criação e desenvolvimento de projetos ponta a ponta. Tenho facilidade em transitar entre o Frontend e o Backend, adaptando-me às necessidades de aplicações web e desktop. No Frontend web, construo interfaces utilizando HTML5, CSS e JavaScript, enquanto para aplicações desktop utilizo C#, python(com Tkinter e CustomTkinter), Electron e Tauri. No Backend, minha experiência em aplicações web envolve Python (Flask e Django), Rust e TypeScript, além de utilizar Rust, Python e C para a lógica e estruturação de outros sistemas.</p>
 
 ###
 
-<p data-importer="text" align="left"></p>
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/brgxl) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/kaio-barbosa) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:kaio.bragab@gmail.com) 
 
-###
-
-<h2 data-importer="text" align="left">I code with</h2>
-
-###
-
+# 💻 Tech Stack:
 <div data-importer="techs" align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
   <img width="12" />
@@ -47,14 +41,12 @@
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=rust" height="40" alt="rust logo"  />
 </div>
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=kaiobarbosa&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
 
-###
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=kaiobarbosa&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
+---
+[![](https://komarev.com/ghpvc/?username=kaiobarbosa&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/kaiobarbosa/kaiobarbosa/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dark&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/kaiobarbosa/kaiobarbosa/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dark&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
-
-
-###
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
